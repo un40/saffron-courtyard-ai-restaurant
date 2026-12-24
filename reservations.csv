@@ -1,0 +1,6 @@
+reservation_id,name,email,guests,date,time,status,table_number
+RES-151900AA,Test Customer,test@example.com,4,2026-12-25,18:00,Confirmed,
+RES-D40CFABF,asmanoor ,abc@gmail.com,2,2026-12-26,01:30,Confirmed,
+RES-2274C013,asma,asma@gmail.com,4,2026-12-25,05:15,Confirmed,
+RES-F60BB2F7,kashan,kashan@gamil.com,10,2027-01-14,00:00,Confirmed,
+RES-28B4D50E,asma,asma@gmail.com,6,2026-12-29,02:30,Confirmed,
